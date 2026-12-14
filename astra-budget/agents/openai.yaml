@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Budget"
+  short_description: "Compare two text request estimates before sending"
+  default_prompt: "Use $astra-budget to check the cost of this request and preserve the evidence needed to verify the result."
